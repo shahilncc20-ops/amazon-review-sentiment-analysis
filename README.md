@@ -12,4 +12,10 @@ The reviews are sample data generated in code, so the scores are high.
 - Predicts sentiment of new reviews
 
 ## Tools
-Python, Google
+Python, Google Colab, Pandas, NumPy, Scikit-learn
+
+## Sample Output
+![Sentiment Analysis Output](sentiment_analysis_output.png)
+
+## How to run
+Open Google Colab, paste the code from the .py file, and run it.
